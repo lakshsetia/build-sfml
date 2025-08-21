@@ -1,0 +1,30 @@
+{
+  "version": 10,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 27,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "vs",
+      "displayName": "Visual Studio 17 2022 config",
+      "description": "Build for Visual Studio 17 2022",
+      "generator": "Visual Studio 17 2022",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "preset_vs": true
+      }
+    },
+    {
+      "name": "make",
+      "displayName": "Makefiles config",
+      "description": "Build for Unix Makefiles",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "preset_make": true
+      }
+    }
+  ]
+}
